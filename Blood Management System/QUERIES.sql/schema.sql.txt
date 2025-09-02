@@ -1,0 +1,7 @@
+CREATE TABLE Donor (
+    DonorID INT PRIMARY KEY AUTO_INCREMENT,
+    Name VARCHAR(100),
+    BloodGroup VARCHAR(5),
+    Age INT,
+    Contact VARCHAR(15)
+);
